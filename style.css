@@ -1,0 +1,9 @@
+body{
+   width: 500px;
+    outline: 5px solid red;
+    margin: 0 auto;
+    font-size: 40px;
+}
+.label{
+   border: 3px solid red;
+}
